@@ -32,3 +32,6 @@ KASLRTest_CODESIGN_FLAGS = -Sentitlements.plist
 KASLRTest_LDFLAGS = -lcompression
 
 include $(THEOS_MAKE_PATH)/application.mk
+
+after-KASLRTest-all::
+	@cp $(CURDIR)/Resources/*.hwx $(THEOS_OBJ_DIR)/KASLRTest.app/
