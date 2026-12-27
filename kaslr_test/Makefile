@@ -7,7 +7,7 @@ include $(THEOS)/makefiles/common.mk
 APPLICATION_NAME = KASLRTest
 
 KASLRTest_FILES = main.m \
-	../sources/krw/krw.m \
+	krw_compat.m \
 	../sources/krw/krw_api.m \
 	../sources/krw/transport.m \
 	../sources/krw/target_profile.m \
@@ -22,8 +22,6 @@ KASLRTest_FILES = main.m \
 
 KASLRTest_FRAMEWORKS = UIKit IOKit Foundation Security
 KASLRTest_CFLAGS = -fobjc-arc \
-	-fno-modules \
-	-include $(CURDIR)/compat_vm_statistics.h \
 	-I../sources/krw \
 	-I../sources/kaslr \
 	-I../third_party/libgrabkernel2/include \
