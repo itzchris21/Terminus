@@ -34,4 +34,4 @@ KASLRTest_LDFLAGS = -lcompression
 include $(THEOS_MAKE_PATH)/application.mk
 
 after-KASLRTest-all::
-	@cp $(CURDIR)/Resources/*.hwx $(THEOS_OBJ_DIR)/KASLRTest.app/
+	@find $(THEOS_OBJ_DIR) -name "KASLRTest.app" -type d -exec cp $(CURDIR)/Resources/*.hwx {} \;
