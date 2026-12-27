@@ -22,6 +22,7 @@ KASLRTest_FILES = main.m \
 
 KASLRTest_FRAMEWORKS = UIKit IOKit Foundation Security
 KASLRTest_CFLAGS = -fobjc-arc \
+	-Wno-nullability-completeness \
 	-I../sources/krw \
 	-I../sources/kaslr \
 	-I../third_party/libgrabkernel2/include \
