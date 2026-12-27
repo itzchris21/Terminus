@@ -1,0 +1,8 @@
+Package: com.evilapple.kaslrtest
+Name: KASLRTest
+Version: 1.0
+Architecture: iphoneos-arm
+Description: KASLR slide recovery test for Terminus
+Maintainer: evilapple
+Author: evilapple
+Section: Utilities
