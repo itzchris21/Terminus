@@ -22,6 +22,7 @@ KASLRTest_FILES = main.m \
 
 KASLRTest_FRAMEWORKS = UIKit IOKit Foundation Security
 KASLRTest_CFLAGS = -fobjc-arc \
+	-fno-modules \
 	-include $(CURDIR)/compat_vm_statistics.h \
 	-I../sources/krw \
 	-I../sources/kaslr \

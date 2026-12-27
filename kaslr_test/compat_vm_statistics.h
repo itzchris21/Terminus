@@ -107,6 +107,7 @@ struct vm_extmod_statistics {
     int64_t task_for_pid_count;
     int64_t task_for_pid_caller_count;
     int64_t thread_creation_count;
+    int64_t thread_creation_caller_count;
 };
 
 typedef struct vm_extmod_statistics vm_extmod_statistics_data_t;
