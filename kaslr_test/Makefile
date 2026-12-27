@@ -14,10 +14,19 @@ KASLRTest_FILES = main.m \
 	../sources/krw/hwx_layout.m \
 	../sources/krw/libkrw_conformance.m \
 	../sources/kaslr/kaslr_slide.c \
-	../sources/kaslr/leak.c
+	../sources/kaslr/leak.c \
+	../third_party/libgrabkernel2/src/grabkernel.m \
+	../third_party/libgrabkernel2/src/appledb.m \
+	../third_party/libgrabkernel2/src/utils.m \
+	../third_party/partial/src/partial.m
 
-KASLRTest_FRAMEWORKS = UIKit IOKit Foundation
-KASLRTest_CFLAGS = -fobjc-arc -I../sources/krw -I../sources/kaslr
+KASLRTest_FRAMEWORKS = UIKit IOKit Foundation Security
+KASLRTest_CFLAGS = -fobjc-arc \
+	-I../sources/krw \
+	-I../sources/kaslr \
+	-I../third_party/libgrabkernel2/include \
+	-I../third_party/partial/include
 KASLRTest_CODESIGN_FLAGS = -Sentitlements.plist
+KASLRTest_LDFLAGS = -lcompression
 
 include $(THEOS_MAKE_PATH)/application.mk
